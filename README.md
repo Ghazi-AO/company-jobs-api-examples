@@ -76,3 +76,7 @@ Open an issue on the Apify page (Issues tab) or here. Board you need that isn't 
 ## License
 
 Examples in this repo: MIT.
+
+## Related: Hiring Signals
+
+Want one row per company (open jobs, new in 7/30/90 days, trend, what changed) instead of full job lists? See [Hiring Signals on Apify](https://apify.com/ghaziao/hiring-signals?utm_source=github&utm_medium=readme&utm_campaign=launch), $0.01 per company checked.
