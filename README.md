@@ -28,6 +28,32 @@ You can. Most of these boards publish public job feeds. The work is in the diffe
 | [`examples/http_one_call.md`](examples/http_one_call.md) | One HTTP call with curl, no library |
 | [`examples/ai_agents_mcp.md`](examples/ai_agents_mcp.md) | Give Claude, Cursor or any MCP client the tool in one line |
 
+## Ready-made examples (open and run on Apify)
+
+**Jobs**
+
+- [Export all jobs from a Greenhouse job board](https://apify.com/ghaziao/company-jobs-scraper/examples/greenhouse-job-board-scraper?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Export all jobs from a Lever careers page](https://apify.com/ghaziao/company-jobs-scraper/examples/lever-jobs-scraper?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Export all jobs from an Ashby job board](https://apify.com/ghaziao/company-jobs-scraper/examples/ashby-jobs-scraper?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Export jobs from a Workday career site](https://apify.com/ghaziao/company-jobs-scraper/examples/workday-jobs-scraper?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Remote engineering jobs at chosen companies](https://apify.com/ghaziao/company-jobs-scraper/examples/remote-engineering-jobs?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Job ads that show a salary range](https://apify.com/ghaziao/company-jobs-scraper/examples/jobs-with-salary-ranges?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Only new jobs, every day](https://apify.com/ghaziao/company-jobs-scraper/examples/daily-new-jobs-monitor?utm_source=github&utm_medium=example&utm_campaign=launch)
+
+**Hiring signals**
+
+- [Which companies on your list are hiring](https://apify.com/ghaziao/hiring-signals/examples/check-which-companies-are-hiring?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Companies building their sales team](https://apify.com/ghaziao/hiring-signals/examples/sales-hiring-signals-for-leads?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Who is hiring for a technology](https://apify.com/ghaziao/hiring-signals/examples/tech-stack-hiring-signals?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Weekly report of hiring changes](https://apify.com/ghaziao/hiring-signals/examples/weekly-hiring-change-monitor?utm_source=github&utm_medium=example&utm_campaign=launch)
+
+**Shopify and WooCommerce**
+
+- [Export a Shopify product catalog](https://apify.com/ghaziao/store-products-monitor/examples/shopify-products-export?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Track Shopify price drops and restocks](https://apify.com/ghaziao/store-products-monitor/examples/shopify-price-change-monitor?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [Export a WooCommerce store's products](https://apify.com/ghaziao/store-products-monitor/examples/woocommerce-products-export?utm_source=github&utm_medium=example&utm_campaign=launch)
+- [See what a competitor has on sale](https://apify.com/ghaziao/store-products-monitor/examples/competitor-sale-tracker?utm_source=github&utm_medium=example&utm_campaign=launch)
+
 ## Example input
 
 ```json
