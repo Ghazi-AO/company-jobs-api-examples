@@ -1,16 +1,16 @@
 # Company jobs API: open jobs from Greenhouse, Lever, Workday and more
 
-Examples for getting **live open jobs from any company's career board** in one consistent JSON format, using the [Company Jobs Scraper on Apify](https://apify.com/ghaziao/company-jobs-scraper?utm_source=github&utm_medium=readme&utm_campaign=launch).
+Examples for getting **live open jobs from any company's career board** in one consistent JSON format, using the [Career Page Jobs Scraper on Apify](https://apify.com/ghaziao/company-jobs-scraper?utm_source=github&utm_medium=readme&utm_campaign=launch).
 
 Give it company names, careers page URLs or job board links. It works out which job board the company uses and returns title, seniority, location, remote, salary (when published or written in the description), department, posted date, apply link and description.
 
-**Supported boards:** Greenhouse, Lever, Ashby, Workable, Recruitee, Personio, Teamtailor, Pinpoint, Gem, Workday (Workday needs the careers site link).
+**Supported boards:** Greenhouse, Lever, Ashby, Workable, Recruitee, Personio, Teamtailor, Gem, Workday (Workday needs the careers site link).
 
 > I built this tool. This repo holds usage examples; the tool itself runs on Apify.
 
 ## Why not call each job board yourself?
 
-You can. Most of these boards publish public job feeds. The work is in the differences: ten different formats, Workday's paging, salaries hidden in description text, remote flags that mean different things, and keeping all of it working when a board changes. The tool returns one schema for all of them, and monitor mode returns only jobs that are new since your last run.
+You can. Most of these boards publish public job feeds. The work is in the differences: nine different formats, Workday's paging, salaries hidden in description text, remote flags that mean different things, and keeping all of it working when a board changes. The tool returns one schema for all of them, and monitor mode returns only jobs that are new since your last run.
 
 ## Quick start
 
