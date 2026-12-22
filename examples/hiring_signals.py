@@ -1,4 +1,4 @@
-"""Run Hiring Signals for a few companies and print one line each.
+"""Run Company Hiring Tracker for a few companies and print one line each.
 
 Needs: pip install apify-client, and your Apify token in the APIFY_TOKEN environment variable.
 """
