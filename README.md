@@ -6,6 +6,8 @@ Give it company names, careers page URLs or job board links. It works out which 
 
 **Supported boards:** Greenhouse, Lever, Ashby, Workable, Recruitee, Personio, Teamtailor, Gem, Workday (Workday needs the careers site link).
 
+**No company names?** Switch on "Search our company list" and give a country and title words. It searches our list of 4,000+ companies on Greenhouse, Lever, Ashby, Personio and Teamtailor and ends after about 2.5 minutes, so in large countries it doesn't reach every company. It returns 100 jobs unless you change that, 1,000 at most.
+
 > I built this tool. This repo holds usage examples; the tool itself runs on Apify.
 
 ## Why not call each job board yourself?
@@ -82,7 +84,7 @@ Full field list: see the tool's README on Apify.
 
 ## Pricing
 
-Pay per job saved plus a tiny fee per company read (about $0.001); filters run first, so filtered-out jobs cost nothing. Current price is on the [Apify page](https://apify.com/ghaziao/company-jobs-scraper?utm_source=github&utm_medium=readme&utm_campaign=launch). Set a maximum cost per run and it stops cleanly there.
+Pay per job saved plus a tiny fee per company you name (about $0.001). The search across our company list has no fee per company. Filters run first, so filtered-out jobs cost nothing. Current price is on the [Apify page](https://apify.com/ghaziao/company-jobs-scraper?utm_source=github&utm_medium=readme&utm_campaign=launch). Set a maximum cost per run and it stops cleanly there.
 
 ## Use it responsibly
 
