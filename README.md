@@ -47,13 +47,6 @@ You can. Most of these boards publish public job feeds. The work is in the diffe
 - [Who is hiring for a technology](https://apify.com/ghaziao/hiring-signals/examples/tech-stack-hiring-signals?utm_source=github&utm_medium=example&utm_campaign=launch)
 - [Weekly report of hiring changes](https://apify.com/ghaziao/hiring-signals/examples/weekly-hiring-change-monitor?utm_source=github&utm_medium=example&utm_campaign=launch)
 
-**Shopify and WooCommerce**
-
-- [Export a Shopify product catalog](https://apify.com/ghaziao/store-products-monitor/examples/shopify-products-export?utm_source=github&utm_medium=example&utm_campaign=launch)
-- [Track Shopify price drops and restocks](https://apify.com/ghaziao/store-products-monitor/examples/shopify-price-change-monitor?utm_source=github&utm_medium=example&utm_campaign=launch)
-- [Export a WooCommerce store's products](https://apify.com/ghaziao/store-products-monitor/examples/woocommerce-products-export?utm_source=github&utm_medium=example&utm_campaign=launch)
-- [See what a competitor has on sale](https://apify.com/ghaziao/store-products-monitor/examples/competitor-sale-tracker?utm_source=github&utm_medium=example&utm_campaign=launch)
-
 ## Example input
 
 ```json
