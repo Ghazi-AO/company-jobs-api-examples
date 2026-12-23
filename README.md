@@ -1,12 +1,12 @@
 # Company jobs API: open jobs from Greenhouse, Lever, Workday and more
 
-Examples for getting **live open jobs from any company's career board** in one consistent JSON format, using the [Career Page Jobs Scraper on Apify](https://apify.com/ghaziao/company-jobs-scraper?utm_source=github&utm_medium=readme&utm_campaign=launch).
+Examples for getting **live open jobs from any company's career board** in one consistent JSON format, using the [Career Site Jobs Search API on Apify](https://apify.com/ghaziao/company-jobs-scraper?utm_source=github&utm_medium=readme&utm_campaign=launch).
 
 Give it company names, careers page URLs or job board links. It works out which job board the company uses and returns title, seniority, location, remote, salary (when published or written in the description), department, posted date, apply link and description.
 
 **Supported boards:** Greenhouse, Lever, Ashby, Workable, Recruitee, Personio, Teamtailor, Gem, Workday (Workday needs the careers site link).
 
-**No company names?** Switch on "Search our company list" and give a country and title words. It searches our list of 4,000+ companies on Greenhouse, Lever, Ashby, Personio and Teamtailor and ends after about 2.5 minutes, so in large countries it doesn't reach every company. It returns 100 jobs unless you change that, 1,000 at most.
+**No company names?** Switch on "Search our company list" and give a country and title words. It searches our list of 5,800+ companies with 170,000+ open jobs on Greenhouse, Lever, Ashby, Personio and Teamtailor and ends after about 2.5 minutes, so in large countries one run doesn't reach every company. To read on where it stopped, switch on "Remember this search and continue it" from the first search. A run returns 100 jobs unless you change that, 1,000 at most.
 
 > I built this tool. This repo holds usage examples; the tool itself runs on Apify.
 
